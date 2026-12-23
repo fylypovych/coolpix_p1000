@@ -21,6 +21,7 @@
 - [Актуальний звіт](reports/current-findings.md)
 - [Продовження: покриття резервної копії та штатні механізми читання](reports/backup-coverage-followup.md)
 - [Межі аварійного завантаження та USB-доступу](reports/recovery-and-usb-boundaries.md)
+- [Практичні варіанти доступу до пам'яті й незалежного відновлення](reports/flash-access-and-service-recovery.md)
 - [SXC та USB/PTP](reports/SXC-research-report.md)
 - [SD, NOR та резервне копіювання](reports/Backup-SD-research-report.md)
 - [Передпублікаційна перевірка](reports/publication-verification.md)
