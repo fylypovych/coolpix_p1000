@@ -1,0 +1,27 @@
+test_components (__main__.Tests.test_components) ... ok
+test_incomplete_is_not_success (__main__.Tests.test_incomplete_is_not_success) ... ok
+test_private_partition_fixture (__main__.Tests.test_private_partition_fixture) ... ok
+test_reboot_in_mod (__main__.Tests.test_reboot_in_mod) ... ok
+test_sequence (__main__.Tests.test_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+hypothetical menu active (seconds): 1800
+{
+  "version": "1.9",
+  "all_six_stock_payload_hashes_match": true,
+  "custom_menu_present": false,
+  "events": [
+    "synthetic 1.6.mod installed (assumed accepted)",
+    "identical PTBL",
+    "identical NDATA",
+    "identical IPL",
+    "identical VRM",
+    "identical A9262",
+    "replaced FIRM"
+  ],
+  "physical_upgrade_tested": false,
+  "same_version_mod_acceptance_proven": false
+}

@@ -1,0 +1,7 @@
+{
+  "format": "p1000-host-sim-fixture-v1",
+  "version": "2.0",
+  "synthetic": true,
+  "hardware_compatible": false,
+  "description": "HOST-ONLY TEST DATA; NOT NIKON FIRMWARE. Cannot be installed on a camera."
+}

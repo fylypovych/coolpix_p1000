@@ -1,0 +1,4 @@
+PASS 1.6 original ('checksum-passed', 14905344)
+PASS 1.9 original ('checksum-passed', 14907392)
+PASS 1.6 corrupt ('rejected', 14905344)
+Real ARM parses LENGTH/SUM and sums main FIRM bytes only, no full package / Flash write.

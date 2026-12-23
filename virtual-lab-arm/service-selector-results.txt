@@ -1,0 +1,11 @@
+1.6 | preprocessor-low: 46 known, 210 unknown, 46 distinct branch offsets, 256/256 PASS
+1.6 | preprocessor-high: 25 known, 231 unknown, 25 distinct branch offsets, 256/256 PASS
+1.6 | service-outer: 28 known, 228 unknown, 28 distinct branch offsets, 256/256 PASS
+1.6 | service-inner: 79 known, 177 unknown, 53 distinct branch offsets, 256/256 PASS
+1.6 | evaluation-mode: 12 known, 244 unknown, 12 distinct branch offsets, 256/256 PASS
+1.9 | preprocessor-low: 46 known, 210 unknown, 46 distinct branch offsets, 256/256 PASS
+1.9 | preprocessor-high: 25 known, 231 unknown, 25 distinct branch offsets, 256/256 PASS
+1.9 | service-outer: 28 known, 228 unknown, 28 distinct branch offsets, 256/256 PASS
+1.9 | service-inner: 79 known, 177 unknown, 53 distinct branch offsets, 256/256 PASS
+1.9 | evaluation-mode: 12 known, 244 unknown, 12 distinct branch offsets, 256/256 PASS
+2560/2560 pure routing tests; no target executed, no camera or payload.

@@ -1,0 +1,4 @@
+PASS 1.6 original ('metadata-passed', 14905344, (131072, 14905344, 1362417152, 4096, 1357083136, 5202432, 0, 0, 1362285824, 131072, 1363055616, 81920, 1362421504, 633856))
+PASS 1.9 original ('metadata-passed', 14907392, (131072, 14907392, 1362419200, 4096, 1357085184, 5202432, 0, 0, 1362287872, 131072, 1363057664, 81920, 1362423552, 633856))
+PASS 1.6 corrupt ('rejected', 14905344, (0, 14905344, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0))
+Real ARM parses main FIRM LENGTH/SUM and component descriptors; no write, no actual update, no hardware.

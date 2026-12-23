@@ -1,0 +1,21 @@
+test_bad_policy_clears_previous_setting (test_config_model.ConfigTests.test_bad_policy_clears_previous_setting) ... ok
+test_boot_reset (test_config_model.ConfigTests.test_boot_reset) ... ok
+test_hypothetical_extension (test_config_model.ConfigTests.test_hypothetical_extension) ... ok
+test_hypothetical_range (test_config_model.ConfigTests.test_hypothetical_range) ... ok
+test_invalid_policy (test_config_model.ConfigTests.test_invalid_policy) ... ok
+test_malformed (test_config_model.ConfigTests.test_malformed) ... ok
+test_native_stop_precedence (test_config_model.ConfigTests.test_native_stop_precedence) ... ok
+test_no_extension_default (test_config_model.ConfigTests.test_no_extension_default) ... ok
+test_no_stale_override (test_config_model.ConfigTests.test_no_stale_override) ... ok
+test_not_ready (test_config_model.ConfigTests.test_not_ready) ... ok
+test_oversize (test_config_model.ConfigTests.test_oversize) ... ok
+test_readiness_strict (test_config_model.ConfigTests.test_readiness_strict) ... ok
+test_ready_absent (test_config_model.ConfigTests.test_ready_absent) ... ok
+test_stock_explicit (test_config_model.ConfigTests.test_stock_explicit) ... ok
+test_unknown_native_state_rejected (test_config_model.ConfigTests.test_unknown_native_state_rejected) ... ok
+test_wrong_type (test_config_model.ConfigTests.test_wrong_type) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK

@@ -1,0 +1,38 @@
+{
+  "model": "Nikon COOLPIX P1000 (N1622)",
+  "note": "The original Nikon binaries are not redistributed. Download for your own camera from the manufacturer under its terms. Version 1.6 was independently archived; manufacturer origin not independently authenticated.",
+  "versions": [
+    {
+      "version": "1.6",
+      "dvr": "1.60",
+      "size": 20960256,
+      "sha256": "91f5976e137d7f78afeb525d16b28555efe1bd2a964c5bad0898299c38cdb44b",
+      "decoded_sha256": "e0b28cf2f472a67da10588e18087bf9b52cd35077aaaffca803f29e67b4eb573",
+      "local_filename": "P1000-1.6-extracted.bin",
+      "provenance": "Third-party archival copy; internal section checksums matched; no independent Nikon CDN comparison.",
+      "manufacturer_page": "https://downloadcenter.nikonimglib.com/en/products/495/COOLPIX_P1000.html",
+      "archive_index": "https://drivers.softpedia.com/get/scanner-digital-camera-webcam/nikon/index23.shtml"
+    },
+    {
+      "version": "1.8",
+      "dvr": "1.81",
+      "size": 20960256,
+      "sha256": "ac5baea961db8299bf40f24124774de0ca02f92bc3c7fdc81ec17e8f1ffc8e89",
+      "decoded_sha256": "20bb702a7c8403de8daa73ec075489fb35b6c3c926487a7145e6970b7224b835",
+      "local_filename": "P1000-1.8-archive.bin",
+      "provenance": "Official Nikon CDN, retrieved and matched byte-for-byte to independent archived copy.",
+      "manufacturer_page": "https://downloadcenter.nikonimglib.com/en/download/fw/548.html",
+      "manufacturer_archive": "https://download.nikonimglib.com/archive7/RcF1G00GlI3B07qhJhO19ghjfD60/firmware.bin"
+    },
+    {
+      "version": "1.9",
+      "dvr": "1.90",
+      "size": 20962304,
+      "sha256": "30642a9ce083b2904cbbb797e8a3761b829ad94b45052eda41a7d40bde73c202",
+      "decoded_sha256": "84c3837702e70e378c5caaf0db92e07d1c77af922422e9f32043f3a51624fcee",
+      "local_filename": "P1000-1.9.bin",
+      "provenance": "Official Nikon download.",
+      "manufacturer_page": "https://downloadcenter.nikonimglib.com/en/download/fw/604.html"
+    }
+  ]
+}

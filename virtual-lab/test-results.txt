@@ -1,0 +1,13 @@
+test_active_corruption_rejects_upgrade (test_lab.LifecycleCLI.test_active_corruption_rejects_upgrade) ... ok
+test_bad_backup_cannot_restore (test_lab.LifecycleCLI.test_bad_backup_cannot_restore) ... ok
+test_bad_stock_never_initializes (test_lab.LifecycleCLI.test_bad_stock_never_initializes) ... ok
+test_corrupted_fixture_rejected (test_lab.LifecycleCLI.test_corrupted_fixture_rejected) ... ok
+test_refuse_existing_workspace (test_lab.LifecycleCLI.test_refuse_existing_workspace) ... ok
+test_roundtrip_exact_original (test_lab.LifecycleCLI.test_roundtrip_exact_original) ... ok
+test_simulated_boot_failure_recovers (test_lab.LifecycleCLI.test_simulated_boot_failure_recovers) ... ok
+test_stock_19_reference_read_only_demo (test_lab.LifecycleCLI.test_stock_19_reference_read_only_demo) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.431s
+
+OK

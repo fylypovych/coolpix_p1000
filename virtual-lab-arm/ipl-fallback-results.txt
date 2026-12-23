@@ -1,0 +1,15 @@
+PASS 1.6 driver 0 result 4
+PASS 1.6 driver 1 result 4
+PASS 1.6 driver 2 result 4
+PASS 1.6 driver 3 result 0
+PASS 1.6 fallback ('nor-read-boundary', 152, (1073741824, 262144, 524288, 268458400), 6)
+PASS 1.6 missing_boot ('return', 137, None, 1)
+PASS 1.6 firm_success ('firm-descriptor-accepted', 76, None, 0)
+PASS 1.9 driver 0 result 4
+PASS 1.9 driver 1 result 4
+PASS 1.9 driver 2 result 4
+PASS 1.9 driver 3 result 0
+PASS 1.9 fallback ('nor-read-boundary', 152, (1073741824, 262144, 524288, 268458400), 6)
+PASS 1.9 missing_boot ('return', 137, None, 1)
+PASS 1.9 firm_success ('firm-descriptor-accepted', 76, None, 0)
+Actual ARM partition lookup and fallback, simulated initial FIRM result; no physical read or SD simulation.

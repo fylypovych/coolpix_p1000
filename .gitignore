@@ -1,0 +1,20 @@
+# Vendor firmware and locally generated analysis files are not source artifacts.
+*.bin
+*.exe
+*.zip
+*.rar
+*.dll
+*.dmp
+*.dump
+*.rom
+*.img
+*.so
+*.pyc
+__pycache__/
+.venv/
+deps/
+analysis-deps/
+*.pcap
+*.pcapng
+*.log
+local-backups/

@@ -1,0 +1,5 @@
+PASS 1.6: actual DVR parse 1.60; IF complete precheck returns 1, original UI branch -> accepted-precheck-ui
+PASS 1.9: actual DVR parse 1.90; IF complete precheck returns 1, original UI branch -> accepted-precheck-ui
+PASS precheck result -1: error-ui
+PASS precheck result 0: other-status
+No full update/file validation, UI display, Flash write or physical downgrade tested.

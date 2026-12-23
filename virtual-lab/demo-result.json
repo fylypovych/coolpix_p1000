@@ -1,0 +1,35 @@
+{
+  "active_file": "restored-stock-1.6.host-data",
+  "active_sha256": "91f5976e137d7f78afeb525d16b28555efe1bd2a964c5bad0898299c38cdb44b",
+  "active_version": "1.6",
+  "backup_sha256": "91f5976e137d7f78afeb525d16b28555efe1bd2a964c5bad0898299c38cdb44b",
+  "events": [
+    {
+      "action": "init",
+      "result": "stock 1.6 loaded",
+      "sequence": 1
+    },
+    {
+      "action": "backup",
+      "result": "stock 1.6 backup verified",
+      "sequence": 2
+    },
+    {
+      "action": "upgrade",
+      "result": "synthetic candidate verified",
+      "sequence": 3
+    },
+    {
+      "action": "boot",
+      "result": "synthetic success condition, not real boot",
+      "sequence": 4
+    },
+    {
+      "action": "rollback",
+      "result": "explicit rollback to exact original stock",
+      "sequence": 5
+    }
+  ],
+  "schema": "p1000-host-simulator-v1",
+  "simulator_only": true
+}

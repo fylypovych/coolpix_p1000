@@ -1,0 +1,17 @@
+1.6 0x9016 unidentified-9016 5
+1.6 0x9520 unidentified-9520 36
+1.6 0x9521 unidentified-9521 38
+1.6 0x9522 unidentified-9522 39
+1.6 0x90c1 known-afdrive 9
+1.6 0x9203 known-live-view-image 23
+1.6 0x9523 unsupported 39
+1.6 0x9000 unsupported 39
+1.9 0x9016 unidentified-9016 5
+1.9 0x9520 unidentified-9520 36
+1.9 0x9521 unidentified-9521 38
+1.9 0x9522 unidentified-9522 39
+1.9 0x90c1 known-afdrive 9
+1.9 0x9203 known-live-view-image 23
+1.9 0x9523 unsupported 39
+1.9 0x9000 unsupported 39
+16/16 PASS: routing only, before handlers; source unchanged
