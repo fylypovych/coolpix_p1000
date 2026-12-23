@@ -1,6 +1,6 @@
 {
   "model": "Nikon COOLPIX P1000 (N1622)",
-  "note": "The original Nikon binaries are not redistributed. Download for your own camera from the manufacturer under its terms. Version 1.6 was independently archived; manufacturer origin not independently authenticated.",
+  "note": "The original Nikon binaries are not redistributed. Download for your own camera from the manufacturer under its terms. Versions 1.6 and 1.7 are independently archived; manufacturer origin not independently authenticated.",
   "versions": [
     {
       "version": "1.6",
@@ -12,6 +12,17 @@
       "provenance": "Third-party archival copy; internal section checksums matched; no independent Nikon CDN comparison.",
       "manufacturer_page": "https://downloadcenter.nikonimglib.com/en/products/495/COOLPIX_P1000.html",
       "archive_index": "https://drivers.softpedia.com/get/scanner-digital-camera-webcam/nikon/index23.shtml"
+    },
+    {
+      "version": "1.7",
+      "dvr": "1.70",
+      "size": 20960256,
+      "sha256": "c0699d2eed03878e9e624b3d2e731909addb8bffcbc352fd907f3592af1f234a",
+      "decoded_sha256": "c29e6495a7933b0bda25e1dd00abe387104839b53127897bc2356da299ef8b6e",
+      "local_filename": "P1000-1.7-archive.bin",
+      "provenance": "Third-party archival copy; internal six section sums matched; no independent Nikon CDN comparison. Nikon release announcement confirms version, not binary identity.",
+      "manufacturer_page": "https://nij.nikon.com/news/support/2024/0416.html",
+      "archive_index": "https://www.touslesdrivers.com/index.php?v_code=78058&v_page=23"
     },
     {
       "version": "1.8",

@@ -24,7 +24,7 @@ def save_once(path, data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('version', choices=['1.6','1.8','1.9'])
+    parser.add_argument('version', choices=['1.6','1.7','1.8','1.9'])
     parser.add_argument('file', type=Path)
     args = parser.parse_args()
     manifest = json.loads((ROOT/'official_firmware'/'manifest.json').read_text())
@@ -48,7 +48,7 @@ def main():
     ram = decompress_lzss(decoded[0xc2a900:0xc2a900+packed_len],ram_len)
     save_once(ROOT/entry['local_filename'], src)
     save_once(ROOT/f'P1000-{args.version}-decoded-analysis.bin', decoded)
-    ram_name = {'1.6':'root-1.6-ram-data.bin','1.8':'root-1.8-ram-data.bin','1.9':'root-ram-data.bin'}[args.version]
+    ram_name = {'1.6':'root-1.6-ram-data.bin','1.7':'root-1.7-ram-data.bin','1.8':'root-1.8-ram-data.bin','1.9':'root-ram-data.bin'}[args.version]
     save_once(ROOT/ram_name, ram)
     print(f'{args.version}: original {sha(src)}; decoded {sha(decoded)}; RAM {sha(ram)}')
 if __name__ == '__main__':

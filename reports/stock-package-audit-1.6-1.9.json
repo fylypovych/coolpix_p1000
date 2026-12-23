@@ -1,0 +1,192 @@
+{
+  "packages": [
+    {
+      "version": "1.6",
+      "file_bytes": 20960256,
+      "header_bytes": 1536,
+      "payload_bytes": 20958720,
+      "sections": [
+        {
+          "section": "FIRM",
+          "bytes": 14905344,
+          "sha256": "cf314ae1dbaed3cd4e4bf70b7128c0679d20653c96e4679f5887815697d35f5b",
+          "sum_matches": true
+        },
+        {
+          "section": "NDATA",
+          "bytes": 5202432,
+          "sha256": "70c06580eedaea57a51a47dcbc4ada8cdd3648004b6bd36900eb07e698ab615a",
+          "sum_matches": true
+        },
+        {
+          "section": "IPL",
+          "bytes": 131072,
+          "sha256": "d5c29d9dadf42f580f86f72c6668e3cb021f8657c9d9dd0e0ea12384a20f2818",
+          "sum_matches": true
+        },
+        {
+          "section": "PTBL",
+          "bytes": 4096,
+          "sha256": "e29fd12e220830c627cf0ea50fb3a4ed5cb72bb739e67995792856de808344db",
+          "sum_matches": true
+        },
+        {
+          "section": "A9262",
+          "bytes": 633856,
+          "sha256": "7c94298353720f09b58f225615917133798ef8f16474ea7274f5894dca26ef81",
+          "sum_matches": true
+        },
+        {
+          "section": "VRM",
+          "bytes": 81920,
+          "sha256": "126bcee1d51cb947d987691ab656e18a3bac61e967d5fc666bbcd53cd45dec28",
+          "sum_matches": true
+        }
+      ],
+      "note": "Container inventory only; not a dump or proof of flash coverage."
+    },
+    {
+      "version": "1.7",
+      "file_bytes": 20960256,
+      "header_bytes": 1536,
+      "payload_bytes": 20958720,
+      "sections": [
+        {
+          "section": "FIRM",
+          "bytes": 14905344,
+          "sha256": "f08272407fd4a88bc8a1ee18c3cda0bab2e3c6c8aa9252df979e0d4f656d3fd8",
+          "sum_matches": true
+        },
+        {
+          "section": "NDATA",
+          "bytes": 5202432,
+          "sha256": "70c06580eedaea57a51a47dcbc4ada8cdd3648004b6bd36900eb07e698ab615a",
+          "sum_matches": true
+        },
+        {
+          "section": "IPL",
+          "bytes": 131072,
+          "sha256": "d5c29d9dadf42f580f86f72c6668e3cb021f8657c9d9dd0e0ea12384a20f2818",
+          "sum_matches": true
+        },
+        {
+          "section": "PTBL",
+          "bytes": 4096,
+          "sha256": "e29fd12e220830c627cf0ea50fb3a4ed5cb72bb739e67995792856de808344db",
+          "sum_matches": true
+        },
+        {
+          "section": "A9262",
+          "bytes": 633856,
+          "sha256": "7c94298353720f09b58f225615917133798ef8f16474ea7274f5894dca26ef81",
+          "sum_matches": true
+        },
+        {
+          "section": "VRM",
+          "bytes": 81920,
+          "sha256": "126bcee1d51cb947d987691ab656e18a3bac61e967d5fc666bbcd53cd45dec28",
+          "sum_matches": true
+        }
+      ],
+      "note": "Container inventory only; not a dump or proof of flash coverage."
+    },
+    {
+      "version": "1.8",
+      "file_bytes": 20960256,
+      "header_bytes": 1536,
+      "payload_bytes": 20958720,
+      "sections": [
+        {
+          "section": "FIRM",
+          "bytes": 14905344,
+          "sha256": "81d3c02e99aad7cf4cecaf172299f0a47fafe59300bfdfbfdc43747264cfdafe",
+          "sum_matches": true
+        },
+        {
+          "section": "NDATA",
+          "bytes": 5202432,
+          "sha256": "70c06580eedaea57a51a47dcbc4ada8cdd3648004b6bd36900eb07e698ab615a",
+          "sum_matches": true
+        },
+        {
+          "section": "IPL",
+          "bytes": 131072,
+          "sha256": "d5c29d9dadf42f580f86f72c6668e3cb021f8657c9d9dd0e0ea12384a20f2818",
+          "sum_matches": true
+        },
+        {
+          "section": "PTBL",
+          "bytes": 4096,
+          "sha256": "e29fd12e220830c627cf0ea50fb3a4ed5cb72bb739e67995792856de808344db",
+          "sum_matches": true
+        },
+        {
+          "section": "A9262",
+          "bytes": 633856,
+          "sha256": "7c94298353720f09b58f225615917133798ef8f16474ea7274f5894dca26ef81",
+          "sum_matches": true
+        },
+        {
+          "section": "VRM",
+          "bytes": 81920,
+          "sha256": "126bcee1d51cb947d987691ab656e18a3bac61e967d5fc666bbcd53cd45dec28",
+          "sum_matches": true
+        }
+      ],
+      "note": "Container inventory only; not a dump or proof of flash coverage."
+    },
+    {
+      "version": "1.9",
+      "file_bytes": 20962304,
+      "header_bytes": 1536,
+      "payload_bytes": 20960768,
+      "sections": [
+        {
+          "section": "FIRM",
+          "bytes": 14907392,
+          "sha256": "4dff3d9811cf7fec9b9087acaff3adf738390051e3049cc31078c49ef43ac587",
+          "sum_matches": true
+        },
+        {
+          "section": "NDATA",
+          "bytes": 5202432,
+          "sha256": "70c06580eedaea57a51a47dcbc4ada8cdd3648004b6bd36900eb07e698ab615a",
+          "sum_matches": true
+        },
+        {
+          "section": "IPL",
+          "bytes": 131072,
+          "sha256": "d5c29d9dadf42f580f86f72c6668e3cb021f8657c9d9dd0e0ea12384a20f2818",
+          "sum_matches": true
+        },
+        {
+          "section": "PTBL",
+          "bytes": 4096,
+          "sha256": "e29fd12e220830c627cf0ea50fb3a4ed5cb72bb739e67995792856de808344db",
+          "sum_matches": true
+        },
+        {
+          "section": "A9262",
+          "bytes": 633856,
+          "sha256": "7c94298353720f09b58f225615917133798ef8f16474ea7274f5894dca26ef81",
+          "sum_matches": true
+        },
+        {
+          "section": "VRM",
+          "bytes": 81920,
+          "sha256": "126bcee1d51cb947d987691ab656e18a3bac61e967d5fc666bbcd53cd45dec28",
+          "sum_matches": true
+        }
+      ],
+      "note": "Container inventory only; not a dump or proof of flash coverage."
+    }
+  ],
+  "payload_sha256_identical": {
+    "FIRM": false,
+    "NDATA": true,
+    "IPL": true,
+    "PTBL": true,
+    "A9262": true,
+    "VRM": true
+  }
+}
