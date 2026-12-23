@@ -28,6 +28,7 @@
 - [Штатна зупинка MP4, термо- й енергозахист](reports/stock-recorder-stop-and-safety.md)
 - [Завершення MP4: записувач, закриття файла, порівняння 1.8/1.9](reports/stock-mp4-finalization.md)
 - [Відтворюваний офлайн-стенд: 46 перевірок меж штатного записувача](reports/recorder-arm-boundary-harness.md)
+- [Структура та перевірка двох справжніх MP4 P1000](reports/native-mp4-structure.md)
 - [SXC та USB/PTP](reports/SXC-research-report.md)
 - [SD, NOR та резервне копіювання](reports/Backup-SD-research-report.md)
 - [Передпублікаційна перевірка](reports/publication-verification.md)

@@ -1,0 +1,212 @@
+[
+  {
+    "label": "ISO800",
+    "source": "https://old.imaging-resource.com/PRODS/nikon-p1000/FULLRES/yvid-DSCN1079-4K-ISO-800.MP4",
+    "validation": {
+      "bytes": 135266304,
+      "sha256": "5554b63b8d32b1a1f252dedb49e3704005fd7ac44dd8d5e224174f4da9f6d83d",
+      "major_brand": "mp42",
+      "compatible_brands": [
+        "mp42",
+        "avc1",
+        "niko"
+      ],
+      "top_level": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 28
+        },
+        {
+          "type": "mdat",
+          "offset": 28,
+          "bytes": 132886496
+        },
+        {
+          "type": "free",
+          "offset": 132886524,
+          "bytes": 20484
+        },
+        {
+          "type": "moov",
+          "offset": 132907008,
+          "bytes": 2299140
+        },
+        {
+          "type": "free",
+          "offset": 135206148,
+          "bytes": 60156
+        }
+      ],
+      "movie_timescale": 30000,
+      "movie_duration_ticks": 420420,
+      "movie_duration_seconds": 14.014,
+      "tracks": [
+        {
+          "handler": "vide",
+          "samples": 420,
+          "chunks": 14,
+          "offset_table": "stco",
+          "sample_bytes": 132659256,
+          "duration_ticks": 420420,
+          "time_scale": 30000,
+          "duration_seconds": 14.014,
+          "stts_ticks": 420420,
+          "stts_seconds": 14.014,
+          "sync_samples": 14,
+          "stts_matches_mdhd": true,
+          "edit_list": [
+            {
+              "segment_duration_movie_ticks": 420420,
+              "media_time": 0,
+              "rate_integer": 1,
+              "rate_fraction": 0,
+              "playback_seconds": 14.014,
+              "media_offset_seconds": 0.0
+            }
+          ]
+        },
+        {
+          "handler": "soun",
+          "samples": 669,
+          "chunks": 14,
+          "offset_table": "stco",
+          "sample_bytes": 227212,
+          "duration_ticks": 685056,
+          "time_scale": 48000,
+          "duration_seconds": 14.272,
+          "stts_ticks": 685056,
+          "stts_seconds": 14.272,
+          "sync_samples": null,
+          "stts_matches_mdhd": true,
+          "edit_list": [
+            {
+              "segment_duration_movie_ticks": 420420,
+              "media_time": 0,
+              "rate_integer": 1,
+              "rate_fraction": 0,
+              "playback_seconds": 14.014,
+              "media_offset_seconds": 0.0
+            }
+          ]
+        }
+      ],
+      "mdat_payload_bytes": 132886488,
+      "indexed_sample_bytes": 132886468,
+      "unindexed_mdat_bytes": 20,
+      "user_data_boxes": [
+        {
+          "type": "NCDT",
+          "bytes": 2292939
+        }
+      ],
+      "assertions": "box boundaries, sample counts, chunk mapping, sync indices, media extents and nonoverlap passed"
+    },
+    "ffmpeg_decode": "pass, no output files"
+  },
+  {
+    "label": "ISO125",
+    "source": "https://old.imaging-resource.com/PRODS/nikon-p1000/FULLRES/yvid-DSCN1078-4K-ISO-125.MP4",
+    "validation": {
+      "bytes": 161742848,
+      "sha256": "4c32e570a21d8eb470dfd2a1668451140bdbcc816871c139f9b4687f69611bd5",
+      "major_brand": "mp42",
+      "compatible_brands": [
+        "mp42",
+        "avc1",
+        "niko"
+      ],
+      "top_level": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 28
+        },
+        {
+          "type": "mdat",
+          "offset": 28,
+          "bytes": 159357648
+        },
+        {
+          "type": "free",
+          "offset": 159357676,
+          "bytes": 25876
+        },
+        {
+          "type": "moov",
+          "offset": 159383552,
+          "bytes": 2231300
+        },
+        {
+          "type": "free",
+          "offset": 161614852,
+          "bytes": 127996
+        }
+      ],
+      "movie_timescale": 30000,
+      "movie_duration_ticks": 480480,
+      "movie_duration_seconds": 16.016,
+      "tracks": [
+        {
+          "handler": "vide",
+          "samples": 480,
+          "chunks": 16,
+          "offset_table": "stco",
+          "sample_bytes": 159102552,
+          "duration_ticks": 480480,
+          "time_scale": 30000,
+          "duration_seconds": 16.016,
+          "stts_ticks": 480480,
+          "stts_seconds": 16.016,
+          "sync_samples": 16,
+          "stts_matches_mdhd": true,
+          "edit_list": [
+            {
+              "segment_duration_movie_ticks": 480480,
+              "media_time": 0,
+              "rate_integer": 1,
+              "rate_fraction": 0,
+              "playback_seconds": 16.016,
+              "media_offset_seconds": 0.0
+            }
+          ]
+        },
+        {
+          "handler": "soun",
+          "samples": 751,
+          "chunks": 16,
+          "offset_table": "stco",
+          "sample_bytes": 255053,
+          "duration_ticks": 769024,
+          "time_scale": 48000,
+          "duration_seconds": 16.021333333333335,
+          "stts_ticks": 769024,
+          "stts_seconds": 16.021333333333335,
+          "sync_samples": null,
+          "stts_matches_mdhd": true,
+          "edit_list": [
+            {
+              "segment_duration_movie_ticks": 480480,
+              "media_time": 0,
+              "rate_integer": 1,
+              "rate_fraction": 0,
+              "playback_seconds": 16.016,
+              "media_offset_seconds": 0.0
+            }
+          ]
+        }
+      ],
+      "mdat_payload_bytes": 159357640,
+      "indexed_sample_bytes": 159357605,
+      "unindexed_mdat_bytes": 35,
+      "user_data_boxes": [
+        {
+          "type": "NCDT",
+          "bytes": 2224447
+        }
+      ],
+      "assertions": "box boundaries, sample counts, chunk mapping, sync indices, media extents and nonoverlap passed"
+    },
+    "ffmpeg_decode": "pass, no output files"
+  }
+]
