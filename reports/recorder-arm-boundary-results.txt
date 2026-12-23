@@ -1,0 +1,63 @@
+=== verify_timer_expiry_recorder ===
+PASS stock 1.8 elapsed=1739 outcome=continue-path status=0x80 instructions=34
+PASS stock 1.8 elapsed=1740 outcome=continue-path status=0x80 instructions=34
+PASS stock 1.8 elapsed=1741 outcome=rec-end-path status=0x1080 instructions=39
+PASS stock 1.9 elapsed=1739 outcome=continue-path status=0x80 instructions=34
+PASS stock 1.9 elapsed=1740 outcome=continue-path status=0x80 instructions=34
+PASS stock 1.9 elapsed=1741 outcome=rec-end-path status=0x1080 instructions=39
+6/6 original ARM boundary tests passed; not full camera or file closure.
+
+=== verify_writer_queue_18 ===
+PASS cont 0 idx 0 message_type 1 payload 00000000000000004433221101000000 sender_steps 19 receiver_steps 22
+PASS cont 0 idx 2 message_type 1 payload 00000000020000004433221101000000 sender_steps 19 receiver_steps 22
+PASS cont 1 idx 0 message_type 2 payload 00000000000000004433221102000000 sender_steps 19 receiver_steps 22
+PASS cont 1 idx 2 message_type 2 payload 00000000020000004433221102000000 sender_steps 19 receiver_steps 22
+4 original-stock sender/receiver dispatch tests; actual packet construction and decoding; queue/event mocks only; no physical I/O
+
+=== verify_writer_policy_18 ===
+PASS close-dispatch 0x32848c type 1 close_status 0 file_index 2 => return-captured ARM steps 4 I/O mocks 1
+PASS close-dispatch 0x32848c type 1 close_status -1 file_index 2 => return-captured ARM steps 4 I/O mocks 1
+PASS close-dispatch 0x32850c type 1 close_status 0 file_index 2 => return-captured ARM steps 4 I/O mocks 1
+PASS close-dispatch 0x32850c type 1 close_status -1 file_index 2 => return-captured ARM steps 4 I/O mocks 1
+PASS last-close-policy 0x32849c type 1 close_status 0 file_index 2 => terminal ARM steps 10 I/O mocks 0
+PASS last-close-policy 0x32849c type 1 close_status -1 file_index 2 => close-error ARM steps 10 I/O mocks 0
+PASS last-close-policy 0x32849c type 2 close_status 0 file_index 2 => segment-continuation ARM steps 10 I/O mocks 0
+PASS last-close-policy 0x32849c type 2 close_status -1 file_index 2 => close-error ARM steps 10 I/O mocks 0
+PASS multi-file-policy 0x32849c type 1 close_status 0 file_index 0 => next-file-A ARM steps 5 I/O mocks 0
+PASS multi-file-policy 0x32849c type 1 close_status -1 file_index 0 => next-file-A ARM steps 5 I/O mocks 0
+PASS last-close-policy 0x32851c type 1 close_status 0 file_index 2 => terminal ARM steps 12 I/O mocks 0
+PASS last-close-policy 0x32851c type 1 close_status -1 file_index 2 => close-error ARM steps 9 I/O mocks 0
+PASS last-close-policy 0x32851c type 2 close_status 0 file_index 2 => segment-continuation ARM steps 12 I/O mocks 0
+PASS last-close-policy 0x32851c type 2 close_status -1 file_index 2 => close-error ARM steps 9 I/O mocks 0
+PASS multi-file-policy 0x32851c type 1 close_status 0 file_index 0 => next-file-B ARM steps 5 I/O mocks 0
+PASS multi-file-policy 0x32851c type 1 close_status -1 file_index 0 => next-file-B ARM steps 5 I/O mocks 0
+16 original-stock bounded tests, no firmware edits, no real file writes; close and metadata callback boundary are separate.
+
+=== verify_disk_capacity_18 ===
+insufficient 1 [(2, 2624, 0, (2048, 0, 2624, 0))] ['capacity', 'log'] [242] ['0x30b018', '0x30b01c', '0x30b020', '0x30b034']
+sufficient 1048576 [(0, 2624, 0, (2048, 0, 2624, 0))] ['capacity'] [236] ['0x30b018', '0x30b01c', '0x30b020']
+highword 4294967296 [(0, 2624, 0, (2048, 0, 2624, 0))] ['capacity'] [236] ['0x30b018', '0x30b01c', '0x30b020']
+3/3 PASS; firmware SHA-256 unchanged
+
+=== verify_thermal_inputs_18 ===
+PASS body raw sample 0 hardware status 0 output 0 instructions 25
+PASS body raw sample 128 hardware status 0 output 128 instructions 25
+PASS body raw sample 255 hardware status 0 output 255 instructions 25
+PASS body raw sample 255 hardware status 1 output unchanged instructions 25
+PASS battery raw sample 0 hardware status 0 output 0 instructions 26
+PASS battery raw sample 128 hardware status 0 output 128 instructions 26
+PASS battery raw sample 255 hardware status 0 output 255 instructions 26
+PASS battery raw sample 255 hardware status 1 output unchanged instructions 26
+8/8 original-stock raw sensor-input forwarding tests pass; no temperature threshold or physical safety response evaluated.
+
+=== verify_low_battery_18 ===
+SOURCE PASS 0 flag 0x25 stop 0xcf0c8 steps 10
+EVENT PASS 0x25 result 1 pair 0c0d steps 114
+SOURCE PASS 5 flag 0x25 stop 0xcf0c8 steps 10
+EVENT PASS 0x25 result 1 pair 0c0d steps 114
+SOURCE PASS 6 flag 0x0 stop 0xcf0f8 steps 7
+EVENT PASS 0x0 result 0 pair a5a5 steps 12
+SOURCE PASS 100 flag 0x0 stop 0xcf0f8 steps 7
+EVENT PASS 0x0 result 0 pair a5a5 steps 12
+EVENT PASS 0x1 result 1 pair 0c0a steps 112
+9/9 stock boundary checks; no device operation, no downstream recorder close.

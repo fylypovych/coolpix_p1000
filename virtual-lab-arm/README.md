@@ -48,3 +48,7 @@ first using `tools/prepare_analysis.py`. The two timer cases return 1740 seconds
 ten separate stock arithmetic cases pass. Same bounds and synthetic mode
 input apply. No extension of physical recording or thermal validation is
 established.
+
+## Recorder and safeguards boundary tests (1.8 / 1.9)
+
+Six additional bounded original-instruction scripts run from repository root after preparing the local decoded images. See the [scope and results](../reports/recorder-arm-boundary-harness.md) and [full run output](../reports/recorder-arm-boundary-results.txt). All 46 checks passed; I/O and queue boundaries are simulated where noted. No camera, MP4 recording, thermal shutdown, or firmware install is emulated end-to-end.

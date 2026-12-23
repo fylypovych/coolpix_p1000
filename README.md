@@ -27,6 +27,7 @@
 - [Три варіанти роботи лише з SD-картою](reports/sd-only-options-validation.md)
 - [Штатна зупинка MP4, термо- й енергозахист](reports/stock-recorder-stop-and-safety.md)
 - [Завершення MP4: записувач, закриття файла, порівняння 1.8/1.9](reports/stock-mp4-finalization.md)
+- [Відтворюваний офлайн-стенд: 46 перевірок меж штатного записувача](reports/recorder-arm-boundary-harness.md)
 - [SXC та USB/PTP](reports/SXC-research-report.md)
 - [SD, NOR та резервне копіювання](reports/Backup-SD-research-report.md)
 - [Передпублікаційна перевірка](reports/publication-verification.md)
