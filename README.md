@@ -23,6 +23,7 @@
 - [Межі аварійного завантаження та USB-доступу](reports/recovery-and-usb-boundaries.md)
 - [Практичні варіанти доступу до пам'яті й незалежного відновлення](reports/flash-access-and-service-recovery.md)
 - [Пошук фізичного дампа та статичний аудит SXC](reports/dump-search-and-sxc-audit.md)
+- [Штатний SD-інтерпретатор та формати виходу](reports/sd-interpreter-output-audit.md)
 - [SXC та USB/PTP](reports/SXC-research-report.md)
 - [SD, NOR та резервне копіювання](reports/Backup-SD-research-report.md)
 - [Передпублікаційна перевірка](reports/publication-verification.md)
